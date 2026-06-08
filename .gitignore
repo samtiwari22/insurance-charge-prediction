@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+models/
+__pycache__/
+*.pyc
+.DS_Store
+heart-checkpoint.csv
